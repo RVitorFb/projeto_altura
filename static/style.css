@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@700;900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Quicksand', 'Segoe UI', Arial, sans-serif;
+    background: url('fundo-ou-textura-de-pedra-ou-rocha.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+h1 {
+    color: #f5f5f5;
+    text-align: center;
+    font-size: 2.5rem;
+    line-height: 3.5rem;
+    margin-bottom: 20px;
+    margin-bottom: 5rem;
+}
+
+/* INPUT COM SETAS CUSTOMIZADAS */
+.input-number-wrapper {
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    margin: 0 auto 28px auto;
+    padding: 0;
+    width: 340px;
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(3px);
+}
+
+.input-number-wrapper input[type="number"] {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 1.3em;
+    font-weight: 700;
+    padding: 18px 46px 18px 22px;
+    width: 100%;
+    border-radius: 14px;
+    text-align: left;
+}
+
+.input-number-wrapper input[type="number"]:focus {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.input-number-wrapper input[type="number"]::-webkit-inner-spin-button,
+.input-number-wrapper input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.input-number-wrapper input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* SETAS */
+.input-number-arrows {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.input-number-arrow {
+    width: 25px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 7px;
+    color: #f5f5f5;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.input-number-arrow:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #000;
+}
+
+/* BOTÃO */
+button,
+.cta-button {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 11px;
+    padding: 16px 46px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+    letter-spacing: 0.04em;
+    margin: 22px auto 0 auto;
+    display: block;
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.25);
+    color: #111;
+}
+
+/* RESULTADO */
+#resultado {
+    margin-top: 20px;
+    font-size: 1.7em;
+    font-weight: 700;
+    color: #e6e6e6;
+    text-align: center;
+}
+
+/* SPINNER */
+.spinner {
+    width: 18px;
+    height: 18px;
+    border: 3px solid #ccc;
+    border-top: 3px solid #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* QR CODE */
+img {
+    width: 150px;
+    height: 150px;
+    margin-top: 30px;
+    margin-left: 85%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    body {
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .input-number-wrapper {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* QR CODE */
+img {
+    width: 150px;
+    height: 150px;
+    margin-top: 50%;
+    margin-left: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+}
+
+@media (max-width: 480px) {
+    .cta-button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* QR CODE */
+img {
+    width: 150px;
+    height: 150px;
+    margin-top: 50%;
+    margin-left: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+}

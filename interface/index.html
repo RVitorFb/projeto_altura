@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Altura Previsível</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="form-card">
+        <h1>PREVISÃO DE ALTURA DO FILHO</h1>
+        <form id="form-prever" autocomplete="off" method="post" action="/prever">
+            <div class="input-number-wrapper">
+                <input type="number" name="altura_pai" id="altura_pai" step="0.1" placeholder="Altura do pai (cm)"
+                    required>
+                <div class="input-number-arrows">
+                    <div class="input-number-arrow" onclick="document.getElementById('altura_pai').stepUp()">▲</div>
+                    <div class="input-number-arrow" onclick="document.getElementById('altura_pai').stepDown()">▼</div>
+                </div>
+            </div>
+            <button type="submit" id="btn-calcular">
+                <span class="btn-text">Calcular</span>
+                <span class="spinner" style="display: none;"></span>
+            </button>
+
+        </form>
+        <div id="resultado"></div>
+    </div>
+    <script src="/static/spinner.js"></script>
+
+    <img src="../static/qr-code.jpg" alt="qr-code">
+
+</body>
+
+
+</html>
